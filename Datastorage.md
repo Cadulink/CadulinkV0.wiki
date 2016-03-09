@@ -2,6 +2,7 @@
 * id: number
 * label: string
 * communityManagerId: number
+
 # Article
 * id: number
 * communityId: number
@@ -10,6 +11,7 @@
 * content: string
 * picture: ?
 * date: date
+
 # User
 * id: number
 * rights: string
