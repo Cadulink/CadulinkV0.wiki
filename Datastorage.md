@@ -23,3 +23,9 @@
 * workPlace: string
 * communites: string[]
 * picture: ?
+
+# Comment
+* id: number
+* articleId: number
+* authorId: number 
+* text: string
